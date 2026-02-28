@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* La imagen de los estudiantes de fondo */
+    background-image: linear-gradient(rgba(0, 45, 90, 0.7), rgba(0, 45, 90, 0.7)), 
+                      url('imagen/titulo.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* CENTRADO MATEMÁTICO */
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;     /* Centro vertical */
+    justify-content: center; /* Centro horizontal */
+    
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* LA CAJA BLANCA DEL FORMULARIO */
+.form-section {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 450px; /* Tamaño ideal */
+    text-align: center;
+    border-top: 8px solid #FFD700; /* Detalle amarillo UNAN */
+}
+
+.logo-form {
+    height: 80px;
+    width: auto;
+}
+
+.titulo-form {
+    color: #004488;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.subtitulo {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.btn-enter {
+    background-color: #004488;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-enter:hover {
+    background-color: #FFD700;
+    color: #004488;
+    transform: translateY(-3px);
+}

@@ -1,0 +1,99 @@
+/* --- ENCABEZADO (Mantenido igual) --- */
+.header-especial {
+    position: relative; 
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fondo-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: 1; 
+    filter: brightness(0.5); 
+}
+
+.contenido-encima {
+    position: relative;
+    z-index: 2; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 90%;
+}
+
+#carouselExample {
+    width: 400px; 
+    border: 2px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.foto-carrusel {
+    height: 200px;
+    object-fit: cover;
+}
+
+.textos-header h1 {
+    color: #f1f1ed;
+    text-shadow: 2px 2px 5px black;
+    text-align: center;
+}
+
+/* --- CUERPO (Imagen ajustada) --- */
+.imagen-pequena-centrada {
+    width: 300px;           /* Ajustado para mejor balance visual */
+    height: auto;           
+    border-radius: 5px;    /* Bordes más suaves */
+    border: 3px solid #eff1f3; /* Borde que combina con tu tema */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3); 
+    margin: 20px auto;      
+    display: block; 
+    image-rendering: -webkit-optimize-contrast; /* Ayuda a la calidad de tus capturas */
+}
+
+/* Ajuste para los párrafos */
+.texto-principal p {
+    line-height: 1.8;       /* Un poco más de aire para leer mejor */
+    margin-bottom: 20px;
+    color: #333;
+    text-align: justify;    
+}
+
+/* --- INTERACCIONES (Bootstrap Collapse) --- */
+.card-body {
+    background-color: rgba(0, 68, 136, 0.05) !important; /* Asegura el color de fondo */
+    border-left: 5px solid #ebeae8 !important;           
+    border-radius: 5px;
+    font-style: italic;
+    color: #e6dede;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Efecto suave cuando aparece el texto escondido */
+.collapse {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Mejora para los enlaces (URLs que pusiste al final) */
+.texto-biografico a {
+    color: #004488;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.texto-biografico a:hover {
+    color: #FFD700;
+    text-decoration: underline;
+}
